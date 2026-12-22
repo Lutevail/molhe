@@ -13,6 +13,8 @@ over the top.
 
 ![The design page: the section on top, the design controls and the checks below](docs/design.png)
 
+![The whiteboard: every check on the design worked out step by step, with its equation number](docs/whiteboard.png)
+
 ## This is a game, not an engineering tool
 
 Molhe is a hobby project made for fun. It borrows formulas from real coastal engineering
