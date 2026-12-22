@@ -9,6 +9,10 @@ sketch it out, shows the working on a whiteboard, prints drawing sheets, lets yo
 quarry and the build, and then throws storms at the section to see what moves and what goes
 over the top.
 
+![A storm wave breaking on the armour of the breakwater's cross-section](docs/storm.png)
+
+![The design page: the section on top, the design controls and the checks below](docs/design.png)
+
 ## This is a game, not an engineering tool
 
 Molhe is a hobby project made for fun. It borrows formulas from real coastal engineering
