@@ -63,6 +63,10 @@ figures or tables copied from these works. Each step on the in-game whiteboard n
   *Coastal Engineering* 14, 499-513. Wavelength approximation.
 - Hasselmann, K. et al. (1973). The JONSWAP wave spectrum, for the storms' wave trains.
 
+## Licence
+
+[MIT](LICENSE). The licence covers this code only, not the works cited above.
+
 ## Made with
 
 [Godot Engine](https://godotengine.org) (MIT licence).
