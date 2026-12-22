@@ -1,0 +1,32 @@
+{
+	"_note": "EN 13383 standard gradings, Rock Manual Tables 3.5 and 3.6: nominal limits NLL/NUL (kg), M50 range (M50min/M50max, kg). price = euro per tonne delivered and placed (game values, not from the manual). Core materials are not EN 13383 gradings: their M50 is a typical value, bulk = placed tonnes per m3, nll/nul = the range a quarry sorts into it.",
+	"gradings": [
+		{"id": "HMA10000-15000", "name": "Heavy 10-15 t", "nll": 10000, "nul": 15000, "m50min": 12000, "m50max": 13000, "price": 48},
+		{"id": "HMA6000-10000", "name": "Heavy 6-10 t", "nll": 6000, "nul": 10000, "m50min": 7680, "m50max": 8710, "price": 42},
+		{"id": "HMA3000-6000", "name": "Heavy 3-6 t", "nll": 3000, "nul": 6000, "m50min": 4430, "m50max": 5060, "price": 36},
+		{"id": "HMA1000-3000", "name": "Heavy 1-3 t", "nll": 1000, "nul": 3000, "m50min": 1870, "m50max": 2310, "price": 30},
+		{"id": "HMA300-1000", "name": "Heavy 300-1000 kg", "nll": 300, "nul": 1000, "m50min": 628, "m50max": 802, "price": 26},
+		{"id": "LMA60-300", "name": "Light 60-300 kg", "nll": 60, "nul": 300, "m50min": 149, "m50max": 236, "price": 22},
+		{"id": "LMA40-200", "name": "Light 40-200 kg", "nll": 40, "nul": 200, "m50min": 101, "m50max": 152, "price": 22},
+		{"id": "LMA10-60", "name": "Light 10-60 kg", "nll": 10, "nul": 60, "m50min": 27, "m50max": 47, "price": 20},
+		{"id": "LMA5-40", "name": "Light 5-40 kg", "nll": 5, "nul": 40, "m50min": 14, "m50max": 28, "price": 20}
+	],
+	"cores": [
+		{"id": "quarry_run", "name": "Quarry run 1-500 kg", "m50": 40, "nll": 1, "nul": 500, "permeable": true, "bulk": 1800, "price": 14},
+		{"id": "sand", "name": "Sand fill with a clay seal", "m50": 0, "permeable": false, "bulk": 1900, "price": 6}
+	],
+	"_units_note": "Concrete armour units, cast at the yard. kt and nv from Table 3.47, roughness from Table 5.10. The interlocking unit is a generic single-layer shape standing in for that family (Table 5.35 design values). price = euro per tonne of concrete cast and placed (game values).",
+	"units": [
+		{"id": "CUBE6", "name": "Concrete cubes 6.5 t", "kind": "cube", "mass": 6500, "density": 2400, "layers": 2, "kt": 1.10, "nv": 0.47, "rough": 0.47, "price": 75},
+		{"id": "CUBE10", "name": "Concrete cubes 10 t", "kind": "cube", "mass": 10000, "density": 2400, "layers": 2, "kt": 1.10, "nv": 0.47, "rough": 0.47, "price": 75},
+		{"id": "CUBE15", "name": "Concrete cubes 15 t", "kind": "cube", "mass": 15000, "density": 2400, "layers": 2, "kt": 1.10, "nv": 0.47, "rough": 0.47, "price": 75},
+		{"id": "CUBE20", "name": "Concrete cubes 20 t", "kind": "cube", "mass": 20000, "density": 2400, "layers": 2, "kt": 1.10, "nv": 0.47, "rough": 0.47, "price": 75},
+		{"id": "CUBE30", "name": "Concrete cubes 30 t", "kind": "cube", "mass": 30000, "density": 2400, "layers": 2, "kt": 1.10, "nv": 0.47, "rough": 0.47, "price": 75},
+		{"id": "LOCK2", "name": "Interlocking units 2.6 m3", "kind": "interlock", "mass": 6240, "density": 2400, "layers": 1, "kt": 1.29, "nv": 0.53, "rough": 0.46, "price": 110},
+		{"id": "LOCK4", "name": "Interlocking units 4 m3", "kind": "interlock", "mass": 9600, "density": 2400, "layers": 1, "kt": 1.29, "nv": 0.53, "rough": 0.46, "price": 110},
+		{"id": "LOCK5", "name": "Interlocking units 5 m3", "kind": "interlock", "mass": 12000, "density": 2400, "layers": 1, "kt": 1.29, "nv": 0.53, "rough": 0.46, "price": 110},
+		{"id": "LOCK8", "name": "Interlocking units 8 m3", "kind": "interlock", "mass": 19200, "density": 2400, "layers": 1, "kt": 1.29, "nv": 0.53, "rough": 0.46, "price": 110},
+		{"id": "LOCK12", "name": "Interlocking units 12 m3", "kind": "interlock", "mass": 28800, "density": 2400, "layers": 1, "kt": 1.29, "nv": 0.53, "rough": 0.46, "price": 110},
+		{"id": "LOCK16", "name": "Interlocking units 16 m3", "kind": "interlock", "mass": 38400, "density": 2400, "layers": 1, "kt": 1.29, "nv": 0.53, "rough": 0.46, "price": 110}
+	]
+}

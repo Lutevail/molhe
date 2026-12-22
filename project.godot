@@ -1,0 +1,25 @@
+; Molhe: design rubble-mound breakwaters and watch them face storms (Godot 4.7, GDScript). See PLAN.md.
+
+config_version=5
+
+[application]
+
+config/name="Molhe"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=1440
+window/size/viewport_height=810
+window/size/mode=0
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/subwindows/embed_subwindows=false
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

@@ -1,0 +1,21 @@
+{
+	"_note": "Construction plant. Wave limits (m, Hs) are the Rock Manual's Table 9.6: hs_dump for bulk dumping, hs_place for controlled placing. Crane mass (t) gives reach and hoist moment by Table 9.5. Rates (tonnes or lifts per day), hire (euro per day) and mob (euro to bring one to site) are game values.",
+	"plant": [
+		{"id": "trucks", "name": "Dump trucks and bulldozer", "kind": "tip", "rate": 3500, "hire": 2000, "mob": 10000, "max": 3,
+			"about": "Tip core from the finished end, working out from the shore."},
+		{"id": "hopper", "name": "Split-hopper barge 800 t", "kind": "dump", "rate": 4000, "hs_dump": 1.5, "hire": 4000, "mob": 60000, "max": 2,
+			"about": "Drops core on the bed, up to 3 m below low water."},
+		{"id": "side", "name": "Side stone dumper 1400 t", "kind": "side", "rate": 2500, "hs_dump": 1.5, "hs_place": 1.25, "hire": 6500, "mob": 100000, "max": 2,
+			"about": "Drops core and stone up to 3 t under water, in rougher seas than a crane barge."},
+		{"id": "crane100", "name": "Crawler crane 100 t", "kind": "crane", "mass": 100, "lifts": 130, "hire": 1500, "mob": 25000, "max": 3,
+			"about": "Places stone from the crest, as far as it reaches."},
+		{"id": "crane200", "name": "Crawler crane 200 t", "kind": "crane", "mass": 200, "lifts": 120, "hire": 2800, "mob": 50000, "max": 3,
+			"about": "Places stone from the crest, as far as it reaches."},
+		{"id": "crane350", "name": "Crawler crane 350 t", "kind": "crane", "mass": 350, "lifts": 110, "hire": 5000, "mob": 90000, "max": 3,
+			"about": "Places stone from the crest, as far as it reaches."},
+		{"id": "barge", "name": "Large crane barge", "kind": "float", "lifts": 130, "hs_dump": 0.8, "hs_place": 0.6, "hire": 6000, "mob": 120000, "max": 3,
+			"about": "Places any stone anywhere, but only in a calm sea."},
+		{"id": "pour", "name": "Concrete crew", "kind": "pour", "rate": 400, "hire": 3500, "mob": 30000, "max": 2,
+			"about": "Casts the crown wall in place on the finished crest."}
+	]
+}

@@ -1,0 +1,126 @@
+{
+	"_note": "Invented sites, in campaign order. Levels in m above chart datum (CD). slope = the seabed's rise per metre seaward of the toe (the foreshore), invented to suit each coast. Storm Hs and Tm at the toe; every = return period in years. sd_max = damage the brief accepts in that storm. On a shallow foreshore a storm also gives h2 (H2%/Hs at the toe) and tm10 (Tm-1,0), as a wave model would (Eqs 5.139/5.140). climate = median daily Hs in midsummer and midwinter and its spread (lognormal), chosen so the brief's storms come about as often as it says. harbour = the plan, m from the breakwater's root: how far out along the coast, seaward and landward the map goes; the quay along the back shore; the quay wants waves under quay_limit m on all but rough_days days a year; ships need entrance m between the head and the back shore; waves come from wave_from degrees off the sea-side normal, towards the shore. build_months = when the client wants it finished. price_factor = stone bought in costs this many times the market price (shipped to an island). Budgets: about 1.3 times the cheapest job the game's finder knows (own quarry, cheapest fleet, repairs to expect), game values. The Porto Brando storms are the Rock Manual's Box 5.13 example.",
+	"sites": [
+		{
+			"id": "cala",
+			"name": "Cala Pequena",
+			"story": "A small marina in a quiet bay. Yachts will lie behind a short breakwater, and people will walk along its crest to watch the sea.",
+			"seabed": -6.0,
+			"bed": "rock",
+			"slope": 0.05,
+			"water_level": 2.6,
+			"tide_range": 2.8,
+			"length": 150,
+			"angle": 0,
+			"harbour": {"width": 420, "sea": 100, "back": 170, "quay": [30, 130], "quay_limit": 0.3, "rough_days": 10, "entrance": 45, "wave_from": 25, "wave_period": 6.0, "shore_reflects": 0.3, "beach_reflects": 0.1, "quay_reflects": 0.9},
+			"design_life": 50,
+			"behind": "pedestrians",
+			"crest_road": 3.0,
+			"budget": 1500000,
+			"build_months": 6,
+			"climate": {"summer": 0.3, "winter": 0.65, "sigma": 0.36, "tm_at_1m": 4.0},
+			"quarry": {"name": "Limestone quarry 5 km away", "factor": 8, "density": 2650, "explosive": 100},
+			"storms": [
+				{"name": "1 in 100 years", "every": 100, "hs": 2.4, "tm": 6.5, "hours": 6, "sd_max": 5.0},
+				{"name": "1 in 25 years", "every": 25, "hs": 2.0, "tm": 6.0, "hours": 4, "sd_max": 2.0}
+			]
+		},
+		{
+			"id": "brando",
+			"name": "Porto Brando",
+			"story": "A fishing port on an open coast. The town wants a breakwater to shelter a new quay. A road for the port's trucks runs along its crest.",
+			"seabed": -14.0,
+			"bed": "sand",
+			"slope": 0.02,
+			"water_level": 3.0,
+			"tide_range": 3.2,
+			"length": 350,
+			"angle": 0,
+			"harbour": {"width": 760, "sea": 170, "back": 270, "quay": [40, 220], "quay_limit": 0.5, "rough_days": 20, "entrance": 125, "wave_from": 20, "wave_period": 7.7, "shore_reflects": 0.3, "beach_reflects": 0.1, "quay_reflects": 0.9},
+			"design_life": 50,
+			"behind": "cars_slow",
+			"crest_road": 5.0,
+			"budget": 21000000,
+			"build_months": 9,
+			"climate": {"summer": 0.55, "winter": 1.2, "sigma": 0.36, "tm_at_1m": 4.5},
+			"quarry": {"name": "Granite quarry 8 km inland", "factor": 11, "density": 2650, "explosive": 100},
+			"storms": [
+				{"name": "1 in 100 years", "every": 100, "hs": 5.0, "tm": 10.0, "hours": 6, "sd_max": 5.0},
+				{"name": "1 in 25 years", "every": 25, "hs": 4.0, "tm": 8.0, "hours": 4, "sd_max": 2.0}
+			]
+		},
+		{
+			"id": "rasa",
+			"name": "Praia Rasa",
+			"story": "A fishing harbour behind a wide surf beach. The seabed is so flat that the biggest waves break before they get here: the depth of the water, not the storm, sets how high they can be. Boat crews work on the crest.",
+			"seabed": -4.0,
+			"bed": "sand",
+			"slope": 0.01,
+			"water_level": 3.4,
+			"tide_range": 3.0,
+			"length": 250,
+			"angle": 0,
+			"harbour": {"width": 560, "sea": 130, "back": 210, "quay": [60, 200], "quay_limit": 0.4, "rough_days": 25, "entrance": 70, "wave_from": 10, "wave_period": 8.0, "shore_reflects": 0.2, "beach_reflects": 0.1, "quay_reflects": 0.9},
+			"design_life": 50,
+			"behind": "staff",
+			"crest_road": 4.0,
+			"budget": 4500000,
+			"build_months": 8,
+			"climate": {"summer": 0.5, "winter": 1.05, "sigma": 0.3, "tm_at_1m": 5.0},
+			"quarry": {"name": "Granite quarry 25 km inland", "factor": 11, "density": 2650, "explosive": 100},
+			"storms": [
+				{"name": "1 in 100 years", "every": 100, "hs": 3.7, "tm": 9.0, "hours": 8, "sd_max": 5.0, "h2": 1.22, "tm10": 11.5},
+				{"name": "1 in 25 years", "every": 25, "hs": 3.4, "tm": 8.5, "hours": 6, "sd_max": 2.0, "h2": 1.25, "tm10": 10.6}
+			]
+		},
+		{
+			"id": "alta",
+			"name": "Ilha Alta",
+			"story": "A ferry port on a small island. The island's own rock is soft and breaks small, and stone from the mainland comes by barge at nearly twice the price. Cars drive along the crest to the ferry.",
+			"seabed": -16.0,
+			"bed": "rock",
+			"slope": 0.067,
+			"water_level": 2.4,
+			"tide_range": 2.6,
+			"length": 400,
+			"angle": 0,
+			"harbour": {"width": 720, "sea": 160, "back": 270, "quay": [60, 260], "quay_limit": 0.5, "rough_days": 15, "entrance": 110, "wave_from": -20, "wave_period": 8.5, "shore_reflects": 0.3, "beach_reflects": 0.1, "quay_reflects": 0.9},
+			"design_life": 50,
+			"behind": "cars_slow",
+			"crest_road": 6.0,
+			"budget": 23000000,
+			"build_months": 12,
+			"price_factor": 1.8,
+			"climate": {"summer": 0.65, "winter": 1.4, "sigma": 0.36, "tm_at_1m": 4.6},
+			"quarry": {"name": "Soft tuff quarry on the island", "factor": 5, "density": 2650, "explosive": 100},
+			"storms": [
+				{"name": "1 in 100 years", "every": 100, "hs": 6.0, "tm": 11.0, "hours": 8, "sd_max": 5.0},
+				{"name": "1 in 25 years", "every": 25, "hs": 5.2, "tm": 10.0, "hours": 6, "sd_max": 2.0}
+			]
+		},
+		{
+			"id": "fundo",
+			"name": "Porto Fundo",
+			"story": "A deep-water port for container ships, open to the full Atlantic swell. Its breakwater is long and deep, and a road on its crest carries the cranes that will look after it.",
+			"seabed": -19.0,
+			"bed": "sand",
+			"slope": 0.033,
+			"water_level": 3.6,
+			"tide_range": 3.4,
+			"length": 450,
+			"angle": 0,
+			"harbour": {"width": 820, "sea": 190, "back": 320, "quay": [80, 400], "bay": 0.15, "quay_limit": 0.8, "rough_days": 15, "entrance": 170, "wave_from": 15, "wave_period": 10.0, "shore_reflects": 0.3, "beach_reflects": 0.1, "quay_reflects": 0.9},
+			"design_life": 50,
+			"behind": "cars_slow",
+			"crest_road": 8.0,
+			"budget": 60000000,
+			"build_months": 30,
+			"climate": {"summer": 0.8, "winter": 1.75, "sigma": 0.36, "tm_at_1m": 5.0},
+			"quarry": {"name": "Basalt quarry 12 km away", "factor": 13, "density": 2650, "explosive": 100},
+			"storms": [
+				{"name": "1 in 100 years", "every": 100, "hs": 7.0, "tm": 12.0, "hours": 10, "sd_max": 5.0},
+				{"name": "1 in 25 years", "every": 25, "hs": 6.2, "tm": 11.0, "hours": 8, "sd_max": 2.0}
+			]
+		}
+	]
+}
